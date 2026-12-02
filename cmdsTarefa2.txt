@@ -1,0 +1,13 @@
+    1  ls
+    2  cat README.md 
+    3  touch identificacao.txt
+    4  printf "Filipe Tavares\n139704\n" > identificacao.txt
+    5  git add identificacao.txt 
+    6  git commit -m"Tarefa 1: adiciona o ficheiro de identificação"
+    7  mkdir js css
+    8  cd js
+    9  echo "//ficheiro de script" > script.js
+   10  touch ../css/style.css
+   11  git add .
+   12  cd ..
+   13  history > cmdsTarefa2.txt

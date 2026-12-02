@@ -8,7 +8,42 @@
 
 </head>
 <body>
-    
+    <main class="container">
+        <div class="row">
+      
+  <div class="col-12 col-md-3">
+                 
+ <form>
+  <div class="mb-3">
+      <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="email" name="email" placeholder="algumacoisa@exemplo.com" required>
+            <div class="valid-feedback">Email valido.</div>
+            <div class="invalid-feedback">Por favor, forneça um endereço de email valido.</div>
+  </div>
+          <div class="mb-3">
+            <label for="assunto" class="form-label">Assunto</label>
+            <input type="text" class="form-control" id="assunto" name="assunto" placeholder="Assunto " required>
+            <div class="valid-feedback">perfeito!</div>
+            <div class="invalid-feedback">O assunto é obrigatorio.</div>
+          </div>
+        <div class="mb-3">
+            <label for="mensagem" class="form-label">Mensagem</label>
+            <textarea class="form-control" id="mensagem" name="mensagem" rows="4" placeholder="Escreva a sua mensagem" required></textarea>
+            <div class="valid-feedback">Mensagem valida.</div>
+            <div class="invalid-feedback">Por favor, escreva uma mensagem.</div>
+          </div>
+
+          <div class="d-flex justify-content-between">
+            <button type="submit" class="btn btn-primary">Enviar</button>
+            <button type="reset" id="btnCancelar" class="btn btn-secondary">Cancelar</button>
+          </div>
+</form>
+  </div>
+  
+        </div>
+
+
+
 
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
 </body>
